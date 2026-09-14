@@ -11,6 +11,7 @@ Las soluciones reflejan mi proceso de aprendizaje durante el cursado, por lo que
 Dependiendo de la materia, el repositorio puede contener proyectos desarrollados en distintos lenguajes y herramientas, entre ellos:
 
 ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![Racket](https://img.shields.io/badge/Racket-9F1D20?style=for-the-badge&logo=racket&logoColor=white)
 
 ## 📂 Estructura del repositorio
@@ -25,12 +26,13 @@ Cada directorio corresponde a una materia e incluye, según corresponda:
 ```text
 lcc-repo
 ├── prog1/      # Programación I
+├── estDatos2/  # Estructuras de Datos y Algoritmos II
 └── README.md
 ```
 
 ## ⚠️ Aviso
 
-Este repositorio se publica con fines educativos y como parte de mi portfolio personal. Las soluciones fueron desarrolladas durante el cursado de la carrera y no deben utilizarse para presentar trabajos académicos como propios.
+Este repositorio se publica con fines educativos y como parte de mi portafolio personal. Las soluciones fueron desarrolladas durante el cursado de la carrera y no deben utilizarse para presentar trabajos académicos como propios.
 
 ## 📜 Licencia
 
