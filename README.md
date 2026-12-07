@@ -26,6 +26,7 @@ Cada directorio corresponde a una materia e incluye, según corresponda:
 ```text
 lcc-repo
 ├── prog1/      # Programación I
+├── prog2/      # Programación II
 ├── estDatos2/  # Estructuras de Datos y Algoritmos II
 └── README.md
 ```
